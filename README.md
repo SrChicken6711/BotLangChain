@@ -46,7 +46,7 @@ Sigue estos pasos para ejecutar el proyecto en tu entorno local:
 
 ### 1. Clonar el repositorio
 ```bash
-git clone [https://github.com/SrChicken6711/BotLangChain.git](https://github.com/SrChicken6711/BotLangChain.git)
+git clone https://github.com/SrChicken6711/BotLangChain.git
 cd BotLangChain
 ```
 
